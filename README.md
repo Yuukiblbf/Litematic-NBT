@@ -1,8 +1,12 @@
 # Litematic-NBT(投影文件转蓝图)
 
-将 Minecraft 的 `.litematic`（Litematica 投影）转换为原版结构方块 `.nbt` 文件的 Windows 桌面工具。
+将 Minecraft 的 `.litematic`（Litematica 投影文件）转换为原版结构方块 `.nbt` 蓝图文件的 Windows 桌面工具，即**投影文件转蓝图**。
 
-下载 `Litematic-NBT.exe` 后双击即可运行。转换在本机完成，不联网，支持批量处理。
+## 下载
+
+[点击下载 Litematic-NBT.exe](https://github.com/Yuukiblbf/Litematic-NBT/raw/main/Litematic-NBT.exe)
+
+约 68.6 MB，Windows 64 位，下载后双击即可运行。转换在本机完成，不联网，支持批量处理。
 
 ## 支持的版本
 
