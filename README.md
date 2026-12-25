@@ -1,4 +1,4 @@
-# Litematic-NBT
+# Litematic-NBT(投影文件转蓝图)
 
 将 Minecraft 的 `.litematic`（Litematica 投影）转换为原版结构方块 `.nbt` 文件的 Windows 桌面工具。
 
